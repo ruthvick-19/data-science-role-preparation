@@ -1,0 +1,6 @@
+Employee Summary
+Rahul - 28 - 70000.0
+Priya - 31 - 65000.0
+Amit - 25 - 55000.0
+Sneha - 35 - 80000.0
+Kiran - 29 - 72000.0

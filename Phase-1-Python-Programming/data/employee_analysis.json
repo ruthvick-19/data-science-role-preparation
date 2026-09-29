@@ -1,0 +1,29 @@
+{
+    "total_records": 8,
+    "valid_records": 6,
+    "invalid_records": 2,
+    "average_salary": 71333.33,
+    "highest_paid_employee": "Amit",
+    "highest_salary": 80000.0,
+    "department_summary": {
+        "data science": {
+            "count": 2,
+            "total_salary": 135000.0,
+            "average_salary": 67500.0
+        },
+        "engineering": {
+            "count": 3,
+            "total_salary": 235000.0,
+            "average_salary": 78333.33
+        },
+        "hr": {
+            "count": 1,
+            "total_salary": 58000.0,
+            "average_salary": 58000.0
+        }
+    },
+    "young_high_earners": [
+        "Rahul",
+        "Amit"
+    ]
+}

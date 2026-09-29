@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Rahul",
+        "age": 28,
+        "salary": 70000
+    },
+    {
+        "name": "Priya",
+        "age": 31,
+        "salary": 65000
+    },
+    {
+        "name": "Amit",
+        "age": 25,
+        "salary": 55000
+    },
+    {
+        "name": "Sneha",
+        "age": 35,
+        "salary": 80000
+    }
+]
