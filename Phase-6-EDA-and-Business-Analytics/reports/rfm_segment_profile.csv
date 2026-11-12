@@ -1,0 +1,10 @@
+Segment,Customer_Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Median_Recency,Median_Frequency,Median_Monetary
+At Risk,504,367.39,3.79,1126.77,374.0,4.0,883.1
+Cannot Lose Them,204,340.66,9.67,4680.94,324.5,7.0,2354.18
+Champions,1265,19.79,17.26,9175.28,16.0,11.0,3956.56
+Hibernating,1352,461.43,1.23,258.23,434.5,1.0,236.09
+Loyal Customers,591,85.56,8.26,2863.93,79.0,7.0,1894.93
+Needs Attention,456,111.57,2.9,1098.87,101.0,3.0,787.13
+Others,521,270.78,1.35,840.82,210.0,1.0,674.7
+Potential Loyalists,717,25.35,2.88,1220.29,23.0,3.0,753.28
+Recent One-Time Buyers,242,30.29,1.0,347.95,30.0,1.0,233.3
